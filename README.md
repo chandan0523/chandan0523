@@ -208,13 +208,13 @@ knowledge of data visualization and modern web technologies.
 
 ---
 
-## Contribution Activity
+## GitHub Contributions
 
 <p align="center">
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=chandan0523&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true"
-    alt="GitHub Contribution Activity Graph"
+    src="https://ghchart.rshah.org/409ba5/chandan0523"
+    alt="Chandan Kumar GitHub Contributions"
   />
 </p>
 
