@@ -61,7 +61,7 @@ knowledge of data visualization and modern web technologies.
 
 **Indian Institute of Technology, Madras**
 
-2023 – Present
+
 
 ---
 
